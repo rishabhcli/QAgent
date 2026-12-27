@@ -1,8 +1,6 @@
 name: Credential-backed adapter smoke
 
 on:
-  schedule:
-    - cron: '41 7 * * 3'
   workflow_dispatch:
 
 permissions:
